@@ -9,4 +9,4 @@ This approach enabled to work with UI-objects faster and use hot reloading (appl
 React Components are independent and reusable bits of code. They serve the same purpose as JavaScript functions, but work in isolation and returns HTML via a render function using [JSX](https://jsx.github.io) which allows mixing HTML with JavaScript.
 
 ***
-[Next: ES6 New Features Summary](/rimander123/react-js-training-course/wiki/reactjs/ES6-new-features-summary)
+[Next: ES6 New Features Summary](/rimander123/react-js-training-course/wiki/ES6-new-features-summary)
