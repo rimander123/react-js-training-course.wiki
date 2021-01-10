@@ -329,3 +329,6 @@ If you’re interested in playing around with React and JSX, you can use an onli
 - React Component: https://reactjs.org/docs/react-component.html
 - State & Lifecycle: https://reactjs.org/docs/state-and-lifecycle.html
 >>>
+
+***
+[Next: Web Apps with RxJS Introduction ](/rimander123/react-js-training-course/wiki/Rxjs-Reactive-Programming)
