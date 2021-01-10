@@ -3,17 +3,17 @@
 **TABLE OF CONTENTS**
 
 **Web Apps with ReactJS**  
-[Introduction](/rimander123/react-js-training-course/wiki/reactjs/ReactJS-Introduction)  
-[ES6 New Features Summary](/rimander123/react-js-training-course/wiki/reactjs/ES6-new-features-summary)  
-[Setup React Workspace](/rimander123/react-js-training-course/wiki/reactjs/setup-react-workspace)
+[Introduction](/rimander123/react-js-training-course/wiki/ReactJS-Introduction)  
+[ES6 New Features Summary](/rimander123/react-js-training-course/wiki/ES6-New-Features-Summary)  
+[Setup React Workspace](/rimander123/react-js-training-course/wiki/Setup-React-Workspace)
 
 **Web Apps with RxJS**  
-[Introduction](/rimander123/react-js-training-course/wiki/rxjs/reactive-programming)  
-[RxJS](/rimander123/react-js-training-course/wiki/rxjs/rxjs)  
+[Introduction](/rimander123/react-js-training-course/wiki/Rxjs-Reactive-Programming)  
+[RxJS](/rimander123/react-js-training-course/wiki/Rxjs)  
 
 **Unit testing**  
-[Introduction](/rimander123/react-js-training-course/wiki/unittest/introduction)  
-[Jest](/rimander123/react-js-training-course/wiki/unittest/Jest)  
+[Introduction](/rimander123/react-js-training-course/wiki/Unittest-Introduction)  
+[Jest](/rimander123/react-js-training-course/wiki/Unittest-Jest)  
 
 
-[Media References](/Videos-and-Reading-References)
+[Media References](/rimander123/react-js-training-course/wiki/Videos-and-Reading-References)
