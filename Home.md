@@ -6,6 +6,7 @@
 [Introduction](/rimander123/react-js-training-course/wiki/ReactJS-Introduction)  
 [ES6 New Features Summary](/rimander123/react-js-training-course/wiki/ES6-New-Features-Summary)  
 [Setup React Workspace](/rimander123/react-js-training-course/wiki/Setup-React-Workspace)
+[ReactJS Terms and Key Components](/rimander123/react-js-training-course/wiki/ReactJS-Terms-and-Key-Components)
 
 **Web Apps with RxJS**  
 [Introduction](/rimander123/react-js-training-course/wiki/Rxjs-Reactive-Programming)  
